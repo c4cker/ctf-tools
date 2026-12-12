@@ -2,17 +2,6 @@
 
 La mayoría de los retos se resuelven **solo con el navegador**. Instalar algo es opcional: sirve para los retos con archivos `.py`, capturas `.pcap` o el repo git.
 
-## Sin instalar nada
-
-| Herramienta | Para qué |
-|---|---|
-| [CyberChef](https://gchq.github.io/CyberChef/) | Base64, hex, César, XOR, Vigenère, detectar qué es un archivo |
-| DevTools del navegador (F12) | Código de la página, cookies, pedidos |
-| [jwt.io](https://jwt.io) | Leer y armar tokens JWT |
-| [jimpl.com](https://jimpl.com) | Metadatos (EXIF) de fotos |
-| [Google Colab](https://colab.research.google.com) | Correr Python sin instalarlo (pide cuenta de Google) |
-| Bloc de notas + Ctrl+F | Buscar en logs |
-
 ## Instalar (Python, Git, Wireshark)
 
 Leé el script antes de correrlo: son pocas líneas y solo usan el gestor de paquetes del sistema.
